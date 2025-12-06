@@ -73,19 +73,6 @@ umd "https://youtube.com/playlist?list=PLxxxxxxxx"
 
 ---
 
-## Wiki Pages
-
-| Page | What's Inside |
-|------|---------------|
-| **[[Installation]]** | Detailed setup guide for all operating systems |
-| **[[Usage Guide]]** | All the commands and options explained |
-| **[[Supported Platforms]]** | Full list of websites that work |
-| **[[FAQ]]** | Common questions (and answers!) |
-| **[[Troubleshooting]]** | Stuck? Check here first |
-| **[[Contributing]]** | Want to help make UMD better? |
-
----
-
 ## Popular Use Cases
 
 ### For Music Lovers
