@@ -1,4 +1,4 @@
-# 🎬 Ultimate Media Downloader Wiki
+# 🎬 Ultimate Media Downloader v2.0.0
 
 **Hey there!** Welcome to the Ultimate Media Downloader (UMD) Wiki! If you've ever wanted to save a YouTube video for offline studying, grab your favorite Spotify playlist for that long bus ride, or download TikToks to share with friends—you're in the right place!
 
@@ -86,9 +86,9 @@ umd "https://youtube.com/playlist?list=PLxxxxxxxx"
 
 ---
 
-## 🎵 Popular Use Cases
+## Popular Use Cases
 
-### For Music Lovers 🎧
+### For Music Lovers
 ```bash
 # Download a Spotify song (searches YouTube automatically)
 umd "https://open.spotify.com/track/xxx"
@@ -97,7 +97,7 @@ umd "https://open.spotify.com/track/xxx"
 umd "URL" --audio-only --format mp3 --embed-metadata --embed-thumbnail
 ```
 
-### For Video Hoarders 📺
+### For Video Hoarders
 ```bash
 # Download in 1080p
 umd "URL" --quality 1080p
@@ -109,7 +109,7 @@ umd "URL" --quality best
 umd "URL" --show-formats
 ```
 
-### For Social Media Addicts 📱
+### For Social Media Addicts
 ```bash
 # Instagram posts/reels
 umd "https://instagram.com/reel/xxx"
@@ -187,7 +187,7 @@ If UMD saved you time or made your life easier, consider:
 
 ---
 
-## 🔧 Built With
+## Built With
 
 UMD stands on the shoulders of giants:
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - The powerhouse behind media extraction
