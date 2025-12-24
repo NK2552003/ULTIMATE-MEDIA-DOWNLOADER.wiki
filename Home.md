@@ -47,14 +47,14 @@ Copy-paste these commands:
 ```bash
 git clone https://github.com/NK2552003/ULTIMATE-MEDIA-DOWNLOADER.git
 cd ULTIMATE-MEDIA-DOWNLOADER
-./scripts/setup.sh
+./scripts/install.sh
 ```
 
 **Windows:**
 ```batch
 git clone https://github.com/NK2552003/ULTIMATE-MEDIA-DOWNLOADER.git
 cd ULTIMATE-MEDIA-DOWNLOADER
-.\scripts\setup.bat
+.\scripts\install.bat
 ```
 
 ### Step 3: Download Stuff!
